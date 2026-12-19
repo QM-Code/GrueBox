@@ -17,3 +17,9 @@ Aim for about 20 minutes on a prepared machine. A new emulator, model download o
 - **Building** — Start with [agent instructions](AGENTS.md). Resume from the app’s own `BUILD.md`.
 - **Looking up a detail** — Choose one branch of the [build guide](guide/README.md) or one [data contract](schemas/README.md).
 - **Exploring** — Open [the mockup](prototypes/index.html) from a local copy in a browser. Try its tabs without a game or an AI connection.
+
+## Code reuse
+
+You and your agent are free to use, copy, modify and redistribute any GrueBox-owned code published in this repository or on [GrueBox.ai](https://gruebox.ai/), for any purpose, including commercial use. No attribution or separate permission is required. Third-party code, games, fonts and other assets retain their own terms.
+
+See the [UI guide](guide/app/ui.md) for design references and working examples from the site.

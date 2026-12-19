@@ -1,6 +1,8 @@
 # Build the workspace
 
-[Open the HTML reference](../../prototypes/index.html) locally. Its sample data illustrates layout. Bind the real app to [server state](runtime.md). Keep the first release on a single origin with browser history and deep links. No sign-in screen.
+Explore [GrueBox.ai](https://gruebox.ai/) for the live design or open the [offline prototype](../../prototypes/index.html). For a specific interaction, inspect the page in browser developer tools. You can [reuse the code](../../README.md#code-reuse) directly. Start with the [seat layout](https://gruebox.ai/static/shared/watch-layout.mjs), [viewer styles](https://gruebox.ai/static/shared/watch-viewer.css) or [playback and team chat](https://gruebox.ai/static/shared/watch-viewer.mjs).
+
+Keep the local build self-contained. Bring over the parts you need, resolve their imports locally and bind them to [local server state](runtime.md). Serve the UI and API from one origin with browser history and deep links. No sign-in screen.
 
 ## First seat
 
