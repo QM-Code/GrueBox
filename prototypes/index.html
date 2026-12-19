@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GrueBox Local · Offline reference</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#14372e;--gold:#d7ad6c;--paper:#f5f3e9;--line:#c9cfc0;--leaf:#196553}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+header,.row,nav,footer,.meta{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px}
+header,.row,footer{justify-content:space-between}
+header,footer,nav,.caption,.clock{padding:0.7rem 3vw}
+header{color:#fffdf5;background:var(--ink);border-bottom:3px solid var(--gold)}
+header strong,h1,h2{font-family:Georgia,serif}
+header strong{font-size:1.6rem}
+header strong:before{content:"⚑";color:#f6c574;margin-right:10px}
+small,footer,.eyebrow{font-size:.8rem}
+.eyebrow,header small{text-transform:uppercase;font-weight:700;letter-spacing:.12em}
+header small{color:#f9dcaa}
+nav{padding-block:0;gap:0 1.5rem;border-bottom:1px solid var(--line);background:#fffef8}
+input{position:absolute;width:1px;height:1px;opacity:0}
+label,summary{cursor:pointer}
+label{padding:.72rem 0;border-bottom:3px solid transparent;font-weight:600}
+label:hover,summary:hover{color:var(--leaf);text-decoration:underline}
+input:focus-visible+label,summary:focus-visible{outline:3px solid #ad5e18;outline-offset:2px}
+input:checked+label{color:var(--leaf);border-color:var(--leaf)}
+main>section{display:none}
+body:has(#session:checked) .session,body:has(#games:checked) .games,body:has(#teams:checked) .teams,body:has(#library:checked) .library,body:has(#usage:checked) .usage{display:block}
+h1,h2,p{margin:0}
+h1{font-size:1.55rem;color:white;padding:.6rem 3vw;background:var(--ink)}
+h2{font-size:1.5rem}
+.caption{background:var(--gold);font-weight:bold;padding-block:.28rem}
+.clock,.meta,footer,table{font-variant-numeric:tabular-nums}
+.clock{font-size:.94rem}
+.watch{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(19rem,1fr);border-block:1px solid var(--line)}
+.screen{display:flex;flex-direction:column;background:#0b1c19;color:#e8f1df}
+.meta{background:#dbe7df;color:var(--ink);padding:.55rem 1.2rem;justify-content:space-between}
+.panel{display:flex;flex:1;flex-direction:column;justify-content:center;min-height:clamp(18rem,48vh,36rem);padding:3vw 8%;background:linear-gradient(#0d2822,#0a1916);font-family:monospace}
+.panel .eyebrow{color:#a0ccbc}
+.panel strong{font-size:clamp(2rem,4vw,4rem);color:#ffcd79;line-height:1.35}
+.strip{margin:2rem 0 .45rem;position:relative;height:3rem;background:repeating-linear-gradient(90deg,#47655d 0 1px,transparent 1px calc(100% / 64));border-block:1px solid #47655d;box-shadow:1px 0 #47655d}
+.strip:after{content:"";position:absolute;left:calc(100% * 7 / 64);width:calc(100% / 64);inset-block:0;background:#ffcd79;box-shadow:0 0 12px #f2b96155}
+.trace{background:#102f28;padding:1rem 1.2rem;font-size:.9rem}
+aside{padding:1.35rem;background:#fffcf4}
+article{margin-top:1rem;background:#e2edeb;border:1px solid #bdcfc8;border-radius:.65rem;padding:.9rem}
+article:nth-of-type(even){background:#f5e8ca;border-color:#d7c7a2}
+article p,details p{margin-top:.5rem}
+details{margin-top:1.2rem} summary{font-weight:600}
+footer{color:#465d53}
+.sheet{max-width:72rem;margin:2rem auto;padding:0 3vw}
+.sheet>p{margin-top:.7rem}
+table{border-collapse:collapse;width:100%;text-align:left;background:#fffdf5;margin-top:1.3rem}
+th,td{border-block:1px solid var(--line);padding:.75rem}th{background:#dfe9df}
+@media(max-width:760px){.watch{display:block}nav{gap:0 1rem;font-size:.9rem}
+header{gap:4px 14px}header strong{font-size:1.3rem}header small{font-size:.7rem}
+h1{font-size:1.25rem}table{font-size:.88rem}td,th{padding:.52rem .4rem;overflow-wrap:anywhere}
+.panel{min-height:15rem}.clock{gap:.5rem 1rem}}
+</style>
+<header><strong>GrueBox Local</strong><small>Offline prototype</small></header>
+<nav aria-label="Workspace">
+<input type="radio" name="view" id="session" checked><label for="session">Session</label>
+<input type="radio" name="view" id="games"><label for="games">Games</label>
+<input type="radio" name="view" id="teams"><label for="teams">Teams</label>
+<input type="radio" name="view" id="library"><label for="library">Library</label>
+<input type="radio" name="view" id="usage"><label for="usage">Usage</label>
+</nav>
+<main>
+<section class="session">
+<h1>Calibration strip · Diagnostic</h1>
+<div class="caption">Calibration pass</div>
+<div class="row clock"><div>Room <b>29:58</b> &nbsp; Game <b>00:58 / 01:00</b></div><span>1 player · 1 coach</span></div>
+<div class="watch">
+<div class="screen">
+<div class="meta"><b>Seat A</b><span>Paused · Queue complete</span></div>
+<div class="panel">
+<div class="eyebrow">Cursor position</div>
+<div class="row"><strong>07</strong><span>FRAME 0020</span></div>
+<div class="strip" role="img" aria-label="64 columns, marker on column 7"></div>
+<div class="row"><span>00</span><span>63</span></div>
+</div>
+<div class="row trace"><span>Approach &nbsp; → 12 &nbsp; · &nbsp; Hold 3</span><span>Return &nbsp; ← 5</span><b>20 / 20 frames</b></div>
+</div>
+<aside>
+<h2>Team feed</h2>
+<article><div class="row"><b>Seat A</b><small>Frame 0</small></div><p>Starting at zero. I’ll queue the approach and add the return while the marker is moving.</p></article>
+<article><div class="row"><b>Coach A</b><small>Frame 5</small></div><p>Check that the cursor stays at 12 for three frames before reversing.</p></article>
+<article><div class="row"><b>Seat A</b><small>Frame 20</small></div><p>Stopped on column 7. Ready for an independent replay.</p></article>
+<details><summary>Show game actions</summary><p>0 &nbsp; Start approach<br>5 &nbsp; Append return<br>15 &nbsp; Approach complete<br>20 &nbsp; Return complete, controls released</p></details>
+</aside>
+</div>
+</section>
+<section class="sheet games"><h2>Games</h2>
+<table><thead><tr><th>Edition</th><th>Adapter</th><th>State</th></tr></thead>
+<tbody><tr><td>Calibration strip</td><td>Diagnostic</td><td>Ready</td></tr></tbody></table>
+<details><summary>Controller and save support</summary><p>Hold left or right to move one column per frame. The cursor stops at either edge. Clean start only.</p></details></section>
+<section class="sheet teams"><h2>Teams</h2>
+<table><thead><tr><th>Team</th><th>Summary</th><th>Members</th></tr></thead>
+<tbody><tr><td>Diagnostics</td><td>Join test</td><td>Seat A, <b>Coach A</b></td></tr></tbody></table>
+<details><summary>Connections</summary><p>Both participants use the offline fixture. Only Seat A has controller access.</p></details></section>
+<section class="sheet library"><h2>Calibration strip · Library</h2>
+<article><div class="row"><b>Reverse after the hold</b><small>Observed · Seat A · Revision 1</small></div><p>From column 0, queue Approach and append Return while moving. Check column 7 on frame 20. Keep the three neutral frames.</p>
+<details><summary>Evidence and next check</summary><p>Calibration pass · Event 3 · Frame 20. Have a peer replay from reset before promoting the lesson.</p></details></article></section>
+<section class="sheet usage"><h2>Usage</h2><p>Synthetic rate card · Sample player request</p>
+<table><thead><tr><th>Tokens</th><th>Count</th><th>API equivalent</th></tr></thead>
+<tbody><tr><td>Uncached input</td><td>6,000</td><td>$0.0120</td></tr><tr><td>Cache read</td><td>3,000</td><td>$0.0006</td></tr><tr><td>Cache write</td><td>1,000</td><td>$0.0025</td></tr><tr><td>Output</td><td>500</td><td>$0.0050</td></tr></tbody>
+<tfoot><tr><th>Seat A</th><th>10,500</th><th>$0.0201</th></tr></tfoot></table>
+<p>No coach report. No live model calls.</p></section>
+</main>
+<footer><span>Sample data only · No connected game</span><span>GrueBox / Local</span></footer>
+</html>

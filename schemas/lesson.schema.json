@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Credited school decision",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "edition",
+    "author",
+    "source_run",
+    "source_seq",
+    "revision",
+    "status",
+    "cue",
+    "move",
+    "check",
+    "limit",
+    "next"
+  ],
+  "properties": {
+    "edition": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[a-z0-9-]+/[a-z0-9-]+$"
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "source_run": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "source_seq": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "candidate",
+        "observed",
+        "author-repeat",
+        "peer-replay"
+      ]
+    },
+    "cue": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 360
+    },
+    "move": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 360
+    },
+    "check": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 360
+    },
+    "limit": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 360
+    },
+    "next": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 360
+    }
+  }
+}

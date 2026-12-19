@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "title": "Calibration pass",
+  "edition": "probe/strip",
+  "objective": "Verify the join and stop on column 7.",
+  "duration_s": 60,
+  "memory": "clean",
+  "mode": "independent",
+  "players": [
+    {
+      "member": "seat-a",
+      "connection": "diagnostic",
+      "model": "fixture",
+      "effort": null
+    }
+  ],
+  "coach": {
+    "member": "coach-a",
+    "connection": "diagnostic",
+    "model": "fixture",
+    "effort": null
+  },
+  "max_paid_usd": 0,
+  "record": false
+}

@@ -1,0 +1,25 @@
+{
+  "run": "run-1",
+  "member": "seat-a",
+  "role": "player",
+  "request_id": "sample-call-1",
+  "at": "2026-01-01T00:00:00Z",
+  "provider": "diagnostic",
+  "model": "fixture",
+  "effort": null,
+  "duration_ms": 120,
+  "status": "completed",
+  "input_total": 10000,
+  "cache_read": 3000,
+  "cache_write": 1000,
+  "output_total": 500,
+  "reasoning": 100,
+  "usd_per_million": {
+    "revision": "synthetic-example",
+    "input": 2,
+    "read": 0.2,
+    "write": 2.5,
+    "output": 10
+  },
+  "billed_usd": null
+}

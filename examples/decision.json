@@ -1,0 +1,12 @@
+{
+  "session": "run-1-seat-a",
+  "turn": 1,
+  "lease": "diagnostic-only",
+  "arguments": {
+    "argv": [
+      "route",
+      "queue",
+      "approach"
+    ]
+  }
+}

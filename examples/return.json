@@ -1,0 +1,11 @@
+{
+  "start": "Calibration strip at column 12 after three neutral frames",
+  "holds": [
+    {
+      "buttons": [
+        "left"
+      ],
+      "frames": 5
+    }
+  ]
+}

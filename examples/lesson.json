@@ -1,0 +1,13 @@
+{
+  "edition": "probe/strip",
+  "author": "seat-a",
+  "source_run": "run-1",
+  "source_seq": 3,
+  "revision": 1,
+  "status": "observed",
+  "cue": "Marker at column zero.",
+  "move": "Queue approach. Append return while moving.",
+  "check": "Column 7 held on frame 20.",
+  "limit": "Requires three neutral frames before reversing.",
+  "next": "Have a peer verify the join from reset."
+}

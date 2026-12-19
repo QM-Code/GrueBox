@@ -1,0 +1,23 @@
+{
+  "api": 1,
+  "version": 5,
+  "id": "probe",
+  "category": "Diagnostic",
+  "protocol": "frames",
+  "supports_seed": false,
+  "module": {
+    "section": "console",
+    "company": null,
+    "model": "Strip",
+    "platform": "Test strip",
+    "games": 1,
+    "regions": [],
+    "collection_bytes": 3,
+    "release": null
+  },
+  "core": {
+    "name": "Fixture only",
+    "revision": "example",
+    "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+  }
+}

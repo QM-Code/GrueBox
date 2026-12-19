@@ -1,0 +1,15 @@
+{
+  "start": "Calibration strip at column 0",
+  "holds": [
+    {
+      "buttons": [
+        "right"
+      ],
+      "frames": 12
+    },
+    {
+      "buttons": [],
+      "frames": 3
+    }
+  ]
+}

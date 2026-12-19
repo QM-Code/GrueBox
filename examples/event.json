@@ -1,0 +1,12 @@
+{
+  "run": "run-1",
+  "seq": 3,
+  "at": "2026-01-01T00:00:00Z",
+  "kind": "route-complete",
+  "member": "seat-a",
+  "frame": 20,
+  "detail": {
+    "column": 7,
+    "paused": true
+  }
+}
